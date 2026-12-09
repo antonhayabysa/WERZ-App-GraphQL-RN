@@ -14,7 +14,7 @@
     "@react-navigation/native": "^6.1.6",
     "@react-navigation/stack": "^6.3.16",
     "@types/react-query": "^1.2.9",
-    "expo": "~48.0.15",
+    "expo": "~58.1.2",
     "expo-status-bar": "~1.4.4",
     "graphql": "^16.6.0",
     "react": "18.2.0",
